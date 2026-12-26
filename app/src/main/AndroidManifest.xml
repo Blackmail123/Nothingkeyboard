@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.nothingkeyboard"
+    android:versionCode="6"
+    android:versionName="1.5.0">
+
+    <uses-sdk
+        android:minSdkVersion="24"
+        android:targetSdkVersion="34" />
+
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_icon_nothing_kb"
+        android:roundIcon="@mipmap/ic_icon_nothing_kb"
+        android:label="Nothing Keyboard"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait" />
+
+        <activity-alias
+            android:name=".IconNothingKb"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_icon_nothing_kb"
+            android:roundIcon="@mipmap/ic_icon_nothing_kb"
+            android:label="Nothing Keyboard"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".IconRedDot"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_icon_red_dot"
+            android:roundIcon="@mipmap/ic_icon_red_dot"
+            android:label="Nothing Keyboard"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".IconGlyphWhite"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_icon_glyph_white"
+            android:roundIcon="@mipmap/ic_icon_glyph_white"
+            android:label="Nothing Keyboard"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".IconDarkMatrix"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_icon_dark_matrix"
+            android:roundIcon="@mipmap/ic_icon_dark_matrix"
+            android:label="Nothing Keyboard"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".IconStealthBlack"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_icon_stealth_black"
+            android:roundIcon="@mipmap/ic_icon_stealth_black"
+            android:label="Nothing Keyboard"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".IconCyberRed"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_icon_cyber_red"
+            android:roundIcon="@mipmap/ic_icon_cyber_red"
+            android:label="Nothing Keyboard"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <service
+            android:name=".NothingIME"
+            android:exported="true"
+            android:label="Nothing Keyboard"
+            android:permission="android.permission.BIND_INPUT_METHOD">
+            <intent-filter>
+                <action android:name="android.view.InputMethod" />
+            </intent-filter>
+            <meta-data
+                android:name="android.view.im"
+                android:resource="@xml/method" />
+        </service>
+
+    </application>
+</manifest>

@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Top row keycaps -->
+    <path android:fillColor="#242428" android:pathData="M24,33h13v11h-13z M40,33h13v11h-13z M56,33h13v11h-13z M72,33h12v11h-12z" />
+    <!-- Middle row keycaps -->
+    <path android:fillColor="#242428" android:pathData="M27,48h13v11h-13z M43,48h13v11h-13z M59,48h13v11h-13z M75,48h9v11h-9z" />
+    <!-- Bottom spacebar + Nothing Red Enter key -->
+    <path android:fillColor="#242428" android:pathData="M24,63h14v11h-14z M41,63h26v11h-26z" />
+    <path android:fillColor="#D71921" android:pathData="M70,63h14v11h-14z" />
+    <!-- Signature dot accent -->
+    <path android:fillColor="#FFFFFF" android:pathData="M30,38m-2,0a2,2 0,1,1 4,0a2,2 0,1,1 -4,0" />
+</vector>
