@@ -1,0 +1,28 @@
+# Signing keys & local secrets
+*.keystore
+*.jks
+*.pk8
+*.pem
+*.env
+
+# Build outputs & packages
+build/
+*.apk
+*.apk.idsig
+*.aab
+
+# Local SDK & compiler binaries
+libs/*.jar
+tools/*.jar
+
+# Backup & temporary files
+*.bak
+*.bak[0-9]*
+*.tmp
+*.swp
+*~
+
+# OS & editor files
+.DS_Store
+.idea/
+*.iml
